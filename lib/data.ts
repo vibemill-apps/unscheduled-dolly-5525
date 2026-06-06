@@ -29,3 +29,4 @@ export const SUGGESTED_PROMPTS: string[] = [
   "Compare train vs car for 100 miles",
   "How can I reduce my food emissions?",
 ];
+// nudge
