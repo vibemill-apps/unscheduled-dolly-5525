@@ -148,7 +148,7 @@ export default function Home() {
   return (
     <div className="flex flex-col h-screen bg-gradient-to-b from-green-50 to-white">
       {/* Header */}
-      <header className="px-4 py-3 bg-white border-b border-green-100 shadow-sm flex items-center justify-between">
+      <header className="px-3 py-3 bg-white border-b border-green-100 shadow-sm flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white text-xl">
             🌱
